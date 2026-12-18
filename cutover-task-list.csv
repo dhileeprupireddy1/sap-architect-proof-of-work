@@ -1,0 +1,11 @@
+task_id,phase,task,owner,dependency,planned_start,planned_duration_min,actual_start,actual_end,gate_or_evidence
+CUT-001,Prepare,Transport freeze communicated,Release,,,,,,Freeze notice
+CUT-002,Prepare,Final backup and restore evidence checked,BASIS,,,,,,Backup log
+CUT-003,Downtime,Batch and interface stop in sequence,Operations,CUT-001,,,,,Queue reconciliation
+CUT-004,Downtime,SUM/DMO execution,SAP ECS,CUT-003,,,,,Hourly checkpoint
+CUT-005,Downtime,Post processing and data conversion checks,SI,CUT-004,,,,,Check report
+CUT-006,Validation,Technical validation checklist,BASIS,CUT-005,,,,,Signed checklist
+CUT-007,Validation,Business validation per process area,Business,CUT-006,,,,,Validator sign off
+CUT-008,Go live,Go/no-go decision,Steering,CUT-007,,,,,Decision record
+CUT-009,Go live,Interface and batch release sequence,Operations,CUT-008,,,,,Reconciliation
+CUT-010,Hypercare,Heightened monitoring and daily defect review,Operations,CUT-009,,,,,Hypercare report

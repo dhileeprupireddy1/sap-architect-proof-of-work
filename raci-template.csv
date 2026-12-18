@@ -1,0 +1,11 @@
+activity,customer_business,customer_it,system_integrator,sap_ecs_rise,notes
+Readiness Check review and remediation decisions,A,A,R,C,Business accepts process impact
+Custom code remediation,C,A,R,I,ATC evidence required
+Maintenance Planner and stack definition,I,A,R,C,
+Target HANA sizing,I,A,R,C,Based on DB size and growth
+SUM/DMO execution in RISE PCE,I,C,C,R,"SI monitors, validates, owns cutover plan"
+Mock conversion analysis and downtime optimisation,C,A,R,C,Timing evidence per phase
+Cutover plan and go/no-go,A,A,R,C,Named decision maker
+Business validation,R,A,C,I,Named validator per process
+Rollback decision,A,A,R,C,Deadline agreed before downtime
+Hypercare and operations handover,C,A,R,C,Exit criteria defined
