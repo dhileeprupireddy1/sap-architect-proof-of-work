@@ -1,0 +1,2 @@
+month,global_account,subaccount,owner_team,service,entitlement_assigned,consumed,unit,cost_centre,variance_vs_forecast_pct,action,saving_baseline,saving_measured,action_owner,due_date
+EXAMPLE,EXAMPLE_GA,EXAMPLE_PRD,BTP Platform,Integration Suite,,,,,,Return surplus entitlement,,,,

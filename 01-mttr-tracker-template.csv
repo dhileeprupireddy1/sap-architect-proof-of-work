@@ -1,0 +1,2 @@
+incident_id,interface,priority,detected_at_alert,acknowledged_at,restored_at_business_validated,mttr_hours,detection_delay_min,triage_delay_min,diagnosis_delay_min,repair_delay_min,root_cause_category,rca_action_id,period_baseline_or_post_change
+EXAMPLE-001,EXAMPLE_INTERFACE,P2,2026-01-05 09:00,2026-01-05 09:10,2026-01-05 11:00,2.0,5,10,45,60,Certificate expiry,RCA-001,baseline

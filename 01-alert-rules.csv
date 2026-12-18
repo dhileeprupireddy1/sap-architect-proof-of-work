@@ -1,0 +1,16 @@
+rule_id,source,condition,severity,itsm_priority,owner_group,runbook_id,suppression_rule
+ALT-001,Integration Suite,Failed messages above threshold in 15 min per interface,Critical,P1,Integration,RB-INT-01,Maintenance window only
+ALT-002,Integration Suite,"Message retry exhausted, dead letter created",Major,P2,Integration,RB-INT-02,None
+ALT-003,Cloud Connector,Tunnel disconnected,Critical,P1,BTP Platform,RB-CON-01,None
+ALT-004,Cloud Connector,"HA shadow unavailable, running single node",Major,P2,BTP Platform,RB-CON-02,None
+ALT-005,Cloud Connector,System certificate expires in 30 days,Warning,P4,BTP Platform,RB-CERT-01,Weekly reminder
+ALT-006,Destination service,Destination health check failing,Major,P2,BTP Platform,RB-CON-03,None
+ALT-007,IAS,Authentication failure rate spike,Major,P2,Identity,RB-IAM-01,None
+ALT-008,Cloud ALM,S/4HANA availability check failed,Critical,P1,BASIS,RB-BAS-01,Maintenance window only
+ALT-009,Focused Run,"Batch job chain failure, business critical",Major,P2,BASIS,RB-BAS-02,None
+ALT-010,HANA,Memory utilisation above agreed threshold sustained 30 min,Major,P2,HANA,RB-HANA-01,None
+ALT-011,HANA,Backup failed or missed schedule,Major,P2,HANA,RB-HANA-02,None
+ALT-012,HANA,HSR replication lag above RPO threshold,Critical,P1,HANA,RB-DR-01,None
+ALT-013,Integration Suite,Queue depth growing 3 consecutive intervals,Warning,P4,Integration,RB-INT-03,Business hours
+ALT-014,API Management,5xx rate above threshold per API product,Major,P2,Integration,RB-API-01,None
+ALT-015,BTP,Subaccount entitlement consumption above 85 percent,Warning,P4,BTP Platform,RB-FIN-01,Weekly reminder

@@ -1,0 +1,11 @@
+id,check,owner,evidence,status
+CON-01,"Cloud Connector HA pair installed, primary and shadow healthy",BTP Platform,HA status screenshot in change record,
+CON-02,Location ID documented per landscape and subaccount,BTP Platform,Architecture record,
+CON-03,"Resource allowlist reviewed, no unapproved wildcards",Architecture,Allowlist export,
+CON-04,"Principal propagation tested with real user, backend authorization enforced",Identity,Test log with backend user,
+CON-05,"Destination naming standard applied, owner recorded",BTP Platform,Destination list,
+CON-06,"Certificate expiry alerting at 60, 30 and 7 days tested",Operations,Alert test record,
+CON-07,"Failure test: primary connector stopped, shadow takeover timed",Operations,Test report,
+CON-08,Audit logging enabled and review cadence agreed,Security,Log review record,
+CON-09,"cTMS lanes configured, destination change treated as production change",Release,Transport lane config,
+CON-10,Troubleshooting runbook published and linked from alerts,Operations,Runbook ID,

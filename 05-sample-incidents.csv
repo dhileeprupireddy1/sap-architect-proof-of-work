@@ -1,0 +1,7 @@
+incident_id,priority,tower,category,opened_at,resolved_at,sla_met,status
+INC-001,P1,Integration,Certificate expiry,2026-01-05 09:00,2026-01-05 11:00,yes,resolved
+INC-002,P2,BASIS,Batch job failure,2026-01-05 10:00,2026-01-05 14:30,yes,resolved
+INC-003,P2,Integration,Destination error,2026-01-06 08:15,2026-01-06 12:00,no,resolved
+INC-004,P3,HANA,Performance,2026-01-06 13:00,,yes,open
+INC-005,P3,BTP,Access request,2026-01-07 09:30,2026-01-07 15:30,yes,resolved
+INC-006,P2,Integration,Certificate expiry,2026-01-08 07:45,2026-01-08 09:15,yes,resolved

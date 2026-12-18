@@ -1,0 +1,2 @@
+test_date,system,scenario,rto_target_min,decision_time_min,database_recovery_min,validation_min,rto_measured_min,rpo_target_min,last_replicated_point,rpo_measured_min,result,gap_id
+EXAMPLE,EXAMPLE_S4H,Primary site loss,,,,,,,,,,
